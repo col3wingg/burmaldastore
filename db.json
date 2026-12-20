@@ -1,22 +1,18 @@
 {
   "users": [
     {
-<<<<<<< HEAD
+      "id": 1,
+      "name": "col3win",
+      "surname": "gg",
+      "photo_url": "https://avatars.githubusercontent.com/u/357517963?v=4",
+      "balance": 99999
+    },
+    {
       "id": 2,
       "name": "Andrii",
       "surname": "Kovalenko",
       "photo_url": "https://depositphotos.com/ru/photos/random-guy.html",
       "balance": 700
     }
-
-=======
-    {
-      "id": 1,
-      "name": "col3win",
-      "surname": "gg",
-      "photo_url": "https://avatars.githubusercontent.com/u/357517963?v=4",
-      "balance": 99999
-    }
->>>>>>> 76545214540fb1a236c1ddb00164d0f8a186dbf5
   ]
 }
