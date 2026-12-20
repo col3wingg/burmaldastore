@@ -1,5 +1,12 @@
 {
   "users": [
+    {
+      "id": 2,
+      "name": "Andrii",
+      "surname": "Kovalenko",
+      "photo_url": "https://depositphotos.com/ru/photos/random-guy.html",
+      "balance": 700
+    }
 
   ]
 }
