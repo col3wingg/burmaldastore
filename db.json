@@ -31,6 +31,7 @@
   ],
   "products": [
     {
+<<<<<<< HEAD
       "id": 2,
       "name": "hleb",
       "taste": "hlebni",
@@ -38,5 +39,13 @@
       "price": 15
     }
 
+=======
+      "id": 1,
+      "name": "Бомбезный телефон",
+      "specs": "POCO X5 Pro",
+      "category": "smartphones",
+      "price": 1500
+    }
+>>>>>>> 09c1bcff8ac14b1d51f6f50c9ac57be17067bcdf
   ]
 }
