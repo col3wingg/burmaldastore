@@ -30,6 +30,12 @@
     }
   ],
   "products": [
-
+    {
+      "id": 1,
+      "name": "Бомбезный телефон",
+      "specs": "POCO X5 Pro",
+      "category": "smartphones",
+      "price": 1500
+    }
   ]
 }
