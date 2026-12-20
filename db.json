@@ -52,6 +52,14 @@
       "category": "flour-based products",
       "price": 15
 
+    },
+    {
+      "id": 4,
+
+      "name": "\\",
+      "specs": "Xiaomi",
+      "category": "smartphones",
+      "price": 999000
     }
   ]
 }
