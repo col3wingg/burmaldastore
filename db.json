@@ -1,5 +1,11 @@
 {
   "users": [
-
+    {
+      "id": 1,
+      "name": "Ilya",
+      "surname": "Bezverkhyi",
+      "photo_url": "https://avatars.githubusercontent.com/u/357517963?v=4",
+      "balance": 99999
+    }
   ]
 }
