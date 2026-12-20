@@ -13,6 +13,13 @@
       "surname": "Kovalenko",
       "photo_url": "https://depositphotos.com/ru/photos/random-guy.html",
       "balance": 700
+    },
+    {
+      "id": 3,
+      "name": "Vlad",
+      "surname": "Riznychok",
+      "photo_url": "https://img.magnific.com/free-photo/blue-bird-3d-illustration_183364-123356.jpg?semt=ais_hybrid&w=740&q=80",
+      "balance": 999999
     }
   ]
 }
