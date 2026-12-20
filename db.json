@@ -39,10 +39,19 @@
     },
     {
       "id": 2,
+
       "name": "Бомбезный телефон",
       "specs": "POCO X5 Pro",
       "category": "smartphones",
       "price": 1500
+    },
+    {
+
+      "name": "hleb",
+      "taste": "hlebni",
+      "category": "flour-based products",
+      "price": 15
+
     }
   ]
 }
